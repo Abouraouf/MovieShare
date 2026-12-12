@@ -380,7 +380,7 @@ Index `ix_messages_conversation` on `(sender_id, receiver_id, id)` for conversat
 | | `user_id` | INT | |
 | | `role` | VARCHAR(10) | `user` or `assistant` |
 | | `message` | TEXT | |
-| | `created_at` | TIMESTAMPTZ | default `NOW()` |
+| | `created_at` | TIMESTAMPTZ | default `NOW()` | 
 
 ---
 
